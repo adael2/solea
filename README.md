@@ -1,2 +1,2 @@
-# vallarta
-This is a mobile app for Vallarta Restaurant
+# Solea
+This is an app for Solea ice cream
